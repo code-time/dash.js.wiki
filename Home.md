@@ -74,3 +74,4 @@ A nightly build of the minified files (actually built every 15min) is also acces
 
 ## By whom
 This project is organized by the [Dash Industry Forum](http://dashif.org/), a non-profit industry association established to catalyze the adoption of MPEG-DASH. [Membership](http://dashif.org/members/) includes many large media companies, including Microsoft, Qualcomm, Ericsson, Adobe, Sony, Cisco, Intel and Akamai.
+
